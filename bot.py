@@ -9,13 +9,8 @@ from utils.embeds import fail
 
 logging.basicConfig(
     level=logging.INFO,
-    format="[%(levelname)s] %(name)s: %(message)s",
-    handlers=[
-        logging.FileHandler("logs/bot.log", encoding="utf-8"),
-        logging.StreamHandler()
-    ]
+    format="[%(levelname)s] %(name)s: %(message)s"
 )
-
 class VanityBot(commands.Bot):
     def __init__(self):
         intents = discord.Intents.default()
